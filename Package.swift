@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LocaiteSDK",
-            url: "https://github.com/locaite-hk/mobile-sdk-spm/releases/download/v2.0.0-beta.18/LocaiteSDK.xcframework.zip",
-            checksum: "a8a5a0a047eb7e669bcc6cdac974c185f736ef899b9fc9a47b473495b6095d1c"
+            url: "https://github.com/locaite-hk/mobile-sdk-spm/releases/download/v2.0.0-beta.19/LocaiteSDK.xcframework.zip",
+            checksum: "1361c843fe37db95f907253f3968659b752816f9419c3ef03b21403f7a133530"
         ),
     ]
 )
