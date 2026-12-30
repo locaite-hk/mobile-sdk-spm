@@ -5,15 +5,15 @@ import PackageDescription
 // hand, or the next release overwrites it.
 let package = Package(
     name: "LocaiteSDK",
-    platforms: [.iOS(.v16)],
+    platforms: [.iOS("15.2")],
     products: [
         .library(name: "LocaiteSDK", targets: ["LocaiteSDK"]),
     ],
     targets: [
         .binaryTarget(
             name: "LocaiteSDK",
-            url: "https://github.com/locaite-hk/mobile-sdk-spm/releases/download/v2.0.0-beta.20/LocaiteSDK.xcframework.zip",
-            checksum: "b811a06d6b4d1fa7e12b4062f57a83000575b669302bf7afa759a901f3ab046d"
+            url: "https://github.com/locaite-hk/mobile-sdk-spm/releases/download/v2.0.0-beta.21/LocaiteSDK.xcframework.zip",
+            checksum: "667a765a172d1a55b7e4d3808320ba46214effdc6ddca07abc2ff6bfc8af337b"
         ),
     ]
 )
